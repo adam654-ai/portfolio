@@ -1,0 +1,24 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adam Mahdi | Portfolio</title><link rel="stylesheet" href="style.css"><script src="data.js"></script><script src="lang.js"></script></head><body>
+<nav><div class="wrap"><b id="brand"></b><div class="nl"><a href="#projects"><span data-l="ar">المشاريع</span><span data-l="en">Projects</span></a><a href="#skills"><span data-l="ar">المهارات</span><span data-l="en">Skills</span></a><a href="#contact"><span data-l="ar">تواصل</span><span data-l="en">Contact</span></a><button id="langbtn" type="button">EN</button></div></div></nav>
+<header class="hero"><div class="wrap hw"><div class="ht"><small id="loc"></small>
+<h1><span data-l="ar">أهلاً، أنا </span><span data-l="en">Hi, I'm </span><span class="gold" id="nm"></span></h1><p id="bio"></p>
+<a class="btn" href="#projects"><span data-l="ar">شوف شغلي</span><span data-l="en">See my work</span></a><a class="btn o" href="#contact"><span data-l="ar">كلمني</span><span data-l="en">Contact me</span></a></div>
+<img id="ph" class="ph" alt="Adam Mahdi" hidden></div></header>
+<main class="wrap"><h2 id="projects"><span data-l="ar">المشاريع</span><span data-l="en">Projects</span></h2><div class="grid" id="pg"></div>
+<h2 id="skills"><span data-l="ar">المهارات</span><span data-l="en">Skills</span></h2><div class="skills" id="sk"></div>
+<h2 id="contact"><span data-l="ar">تواصل</span><span data-l="en">Contact</span></h2><div class="contact" id="ct"></div></main>
+<footer id="ft"></footer>
+<script>
+var P=window.PORTFOLIO,$=function(i){return document.getElementById(i)};
+function render(){
+ document.title=t(P.name)+" | Portfolio";$("brand").textContent=t(P.name);$("nm").textContent=t(P.name);$("bio").textContent=t(P.bio);$("loc").textContent=t(P.title)+" · "+t(P.location);
+ $("pg").innerHTML=P.projects.map(function(p){return '<article class="card"><div class="cover '+p.cover+'">'+p.name+'</div><div class="body"><div class="tag">'+t(p.type)+'</div><h3>'+p.name+'</h3><p>'+t(p.desc)+'</p><div class="chips">'+p.tech.map(function(x){return '<span>'+x+'</span>'}).join("")+'</div><a class="go" href="'+p.link+'">'+t(p.cta)+' '+(LANG()==="ar"?"←":"→")+'</a></div></article>'}).join("");
+ $("sk").innerHTML=P.skills.map(function(s){return '<span>'+s+'</span>'}).join("");
+ var c=[["WhatsApp",P.whatsapp&&"https://wa.me/"+P.whatsapp],["Email",P.email&&"mailto:"+P.email],["LinkedIn",P.linkedin],["GitHub",P.github]].filter(function(x){return x[1]});
+ $("ct").innerHTML=c.map(function(x){return '<a href="'+x[1]+'" target="_blank" rel="noopener">'+x[0]+'</a>'}).join("");
+ $("ft").textContent="© "+new Date().getFullYear()+" "+t(P.name);
+}
+if(P.photo){$("ph").src=P.photo;$("ph").hidden=false}
+document.addEventListener("langchange",render);render();
+</script></body></html>

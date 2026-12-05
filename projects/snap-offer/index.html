@@ -1,0 +1,27 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>عرض سناب | Snap Offer</title>
+<style>a{text-decoration:none;color:inherit}
+:root{--g:#e0b04a}*{box-sizing:border-box;margin:0}body{font-family:Tahoma,"Segoe UI",Arial,sans-serif;background:#0b0b0d;color:#f3efe6;line-height:1.8;padding-bottom:76px}
+.w{max-width:960px;margin:auto;padding:0 20px}
+.hero{text-align:center;padding:80px 0 50px;background:radial-gradient(circle at 50% 0,#2a2108,#0b0b0d 65%)}
+.hero h1{font-size:clamp(2rem,7vw,3.4rem);line-height:1.35}.hero h1 span{color:var(--g)}.hero p{color:#b9b2a2;max-width:560px;margin:14px auto}
+.b{display:inline-block;margin:8px 6px;padding:13px 28px;border-radius:12px;font-weight:700;color:#1a1405;background:linear-gradient(135deg,#f3d27a,#c08a1e)}.b.o{background:none;color:var(--g);border:1px solid var(--g)}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:50px 0}
+.f div{background:#15130d;border:1px solid #3a2f12;border-radius:16px;padding:22px}.f h3{color:var(--g)}.f p{color:#b9b2a2}
+form{max-width:520px;margin:30px auto 40px;background:#15130d;border:1px solid #3a2f12;border-radius:16px;padding:24px}
+form h2{color:var(--g);margin-bottom:12px}input,select{width:100%;margin:8px 0;padding:12px;border-radius:10px;border:1px solid #3a2f12;background:#0b0b0d;color:#fff;font:inherit}
+button{width:100%;margin-top:10px;padding:13px;border:0;border-radius:10px;font:700 1rem Tahoma;background:linear-gradient(135deg,#f3d27a,#c08a1e);cursor:pointer}
+.bar{position:fixed;bottom:0;inset-inline:0;display:flex;gap:8px;padding:10px;background:#0b0b0df2;border-top:1px solid #3a2f12}
+.bar a{color:#111;flex:1;text-align:center;padding:12px;border-radius:10px;font-weight:700;background:var(--g);color:#111}.bar a+a{background:#25d366}
+@media(min-width:760px){.bar{display:none}body{padding-bottom:0}}
+</style></head><body>
+<section class="hero"><div class="w"><h1>زوّد متابعينك على سناب <span>بعرض يستاهل</span></h1><p>خدمة سريعة وآمنة وبنتيجة واضحة. اطلب دلوقتي واحصل على خطة تناسبك.</p>
+<a class="b" href="#order">اطلب العرض</a><a class="b o" id="wa1" href="#">كلمنا واتساب</a><a class="b o" href="#features">اعرف أكتر</a></div></section>
+<div class="w"><div class="f" id="features"><div><h3>سرعة</h3><p>بنبدأ التنفيذ في نفس اليوم.</p></div><div><h3>ضمان</h3><p>لو حصل أي نقص بنعوّضه.</p></div><div><h3>دعم</h3><p>رد سريع على واتساب.</p></div></div>
+<form id="order"><h2>اطلب دلوقتي</h2><input id="n" placeholder="الاسم" required><input id="u" placeholder="يوزر سناب" required>
+<select id="p"><option>الباقة الأساسية</option><option>الباقة المتوسطة</option><option>الباقة الذهبية</option></select><button>ابعت على واتساب</button></form></div>
+<div class="bar"><a href="#order">اطلب الآن</a><a id="wa2" href="#">واتساب</a></div>
+<script>
+const NUM="201285352185"; // رقم واتساب
+const L="https://wa.me/"+NUM;wa1.href=L;wa2.href=L;
+order.onsubmit=e=>{e.preventDefault();open(L+"?text="+encodeURIComponent("أهلاً، أنا "+n.value+"\nيوزر سناب: "+u.value+"\nالباقة: "+p.value))}
+</script></body></html>
