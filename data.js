@@ -4,8 +4,8 @@ window.PORTFOLIO = {
   title: { ar: "مطوّر ويب | طالب حاسبات", en: "Web Developer | Computing Student" },
   location: { ar: "المنيا، مصر", en: "Minya, Egypt" },
   bio: {
-    ar: "طالب في سنة تانية حاسبات من المنيا. بحب أبني مواقع وأنظمة شغالة من الفكرة للتشغيل: واجهات واضحة، وباك إند بسيط، وقواعد بيانات.",
-    en: "Second-year computing student from Minya. I build working websites and systems from idea to launch: clear interfaces, simple back ends and databases."
+    ar: "طالب في سنة تانية حاسبات من المنيا. بحب أبني مواقع وأنظمة شغالة من الفكرة للتشغيل: واجهات واضحة، وباك إند خفيف، وقواعد بيانات.",
+    en: "Second-year computing student from Minya. I build working websites and systems from idea to launch: clear interfaces, lightweight back ends and databases."
   },
   photo: "assets/adam.jpg",          // delete this line to hide the photo
   email: "adammahdi240@gmail.com",
