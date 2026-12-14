@@ -2,10 +2,10 @@
 <title>Adam Mahdi | Portfolio</title>
 <meta property="og:type" content="website">
 <meta property="og:title" content="آدم مهدي | Portfolio">
-<meta name="description" content="بورتفوليو آدم مهدي: طالب سنة تانية، قسم تقنية المعلومات IT، جامعة المنيا، يبني مواقع وأنظمة شغالة من الفكرة للتشغيل، فيه مشاريع زي CareLink وVisit Egypt.">
-<meta property="og:description" content="بورتفوليو آدم مهدي: طالب سنة تانية، قسم تقنية المعلومات IT، جامعة المنيا، يبني مواقع وأنظمة شغالة من الفكرة للتشغيل، فيه مشاريع زي CareLink وVisit Egypt.">
+<meta name="description" content="بورتفوليو آدم مهدي: طالب السنة الثانية، قسم تقنية المعلومات، جامعة المنيا. أبني تطبيقات ويب كاملة من تصميم قاعدة البيانات إلى الواجهة، فيها CareLink وVisit Egypt وصفحات هبوط متجاوبة.">
+<meta property="og:description" content="بورتفوليو آدم مهدي: طالب السنة الثانية، قسم تقنية المعلومات، جامعة المنيا. أبني تطبيقات ويب كاملة من تصميم قاعدة البيانات إلى الواجهة، فيها CareLink وVisit Egypt وصفحات هبوط متجاوبة.">
 <meta property="og:url" content="https://adam654-ai.github.io/portfolio/">
-<meta property="og:image" content="https://adam654-ai.github.io/portfolio/assets/og-cover.jpg">
+<meta property="og:image" content="https://adam654-ai.github.io/portfolio/assets/og-cover-v2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="style.css"><script src="data.js"></script><script src="lang.js"></script></head><body>
@@ -13,7 +13,7 @@
 <header class="hero"><div class="wrap hw"><div class="ht"><small id="loc"></small>
 <h1><span data-l="ar">أهلاً، أنا </span><span data-l="en">Hi, I'm </span><span class="gold" id="nm"></span></h1><p id="bio"></p>
 <a class="btn" href="#projects"><span data-l="ar">شوف شغلي</span><span data-l="en">See my work</span></a><a class="btn o" href="#contact"><span data-l="ar">كلمني</span><span data-l="en">Contact me</span></a></div>
-<img id="ph" class="ph" alt="Adam Mahdi" hidden></div></header>
+</div></header>
 <main class="wrap"><h2 id="projects"><span data-l="ar">المشاريع</span><span data-l="en">Projects</span></h2><div class="grid" id="pg"></div>
 <h2 id="skills"><span data-l="ar">المهارات</span><span data-l="en">Skills</span></h2><div class="skills" id="sk"></div>
 <h2 id="contact"><span data-l="ar">تواصل</span><span data-l="en">Contact</span></h2><div class="contact" id="ct"></div></main>
@@ -28,6 +28,5 @@ function render(){
  $("ct").innerHTML=c.map(function(x){return '<a href="'+x[1]+'" target="_blank" rel="noopener">'+x[0]+'</a>'}).join("");
  $("ft").textContent="© "+new Date().getFullYear()+" "+t(P.name);
 }
-if(P.photo){$("ph").src=P.photo;$("ph").hidden=false}
 document.addEventListener("langchange",render);render();
 </script></body></html>

@@ -4,10 +4,9 @@ window.PORTFOLIO = {
   title: { ar: "مطوّر ويب | طالب تقنية المعلومات", en: "Web Developer | IT Student" },
   location: { ar: "المنيا، مصر", en: "Minya, Egypt" },
   bio: {
-    ar: "طالب في سنة تانية، قسم تقنية المعلومات IT، جامعة المنيا. بحب أبني مواقع وأنظمة شغالة من الفكرة للتشغيل: واجهات واضحة، وباك إند خفيف، وقواعد بيانات.",
-    en: "Second-year IT student at Minya University. I build working websites and systems from idea to launch: clear interfaces, lightweight back ends and databases."
+    ar: "طالب في السنة الثانية، قسم تقنية المعلومات، جامعة المنيا. أبني تطبيقات ويب كاملة، من تصميم قاعدة البيانات إلى الواجهة التي يستخدمها الناس فعليًا: نظام حجز مواعيد مستشفى بـ Node.js وExpress وSQLite، وديمو لحجز تذاكر المزارات، ومجموعة صفحات هبوط متجاوبة. أعمل بـ C# وSQL Server وHTML وCSS وJavaScript، وأهتم بالبنية الواضحة والكود المقروء والواجهة السهلة.",
+    en: "Second-year Information Technology student at Minya University. I build complete web applications, from the database design to the interface people actually use: a hospital appointment system built with Node.js, Express and SQLite, a tourism ticket-booking demo, and a set of responsive landing pages. I work in C#, SQL Server, HTML, CSS and JavaScript, and I care about clean structure, readable code and an interface that is easy to use."
   },
-  photo: "assets/adam.jpg",          // delete this line to hide the photo
   email: "adammahdi240@gmail.com",
   whatsapp: "201285352185",
   linkedin: "https://www.linkedin.com/in/adam-mahdi-259217435",
